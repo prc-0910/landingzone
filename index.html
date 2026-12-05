@@ -111,6 +111,7 @@ h2{font:700 clamp(1.7rem,3.6vw,2.4rem)/1.1 var(--display);letter-spacing:-.02em;
 .phases span{color:var(--muted);font-size:.95rem}
 .gets{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:14px;border-top:1px dashed var(--line)}
 .gets span{font:500 .78rem var(--mono);color:var(--ink);background:var(--paper);border:1px solid var(--line);padding:4px 9px;border-radius:3px}
+.shiplist{display:grid;gap:18px}
 .shipped{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0;background:var(--sheet);border:1px solid var(--line);border-radius:4px;overflow:hidden}
 .shipped .shot{display:block;border-right:1px solid var(--line);background:var(--paper)}
 .shipped .shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left}
@@ -120,6 +121,8 @@ h2{font:700 clamp(1.7rem,3.6vw,2.4rem)/1.1 var(--display);letter-spacing:-.02em;
 .shipped p{margin:0;color:var(--muted)}
 .shipped .live{display:inline-flex;align-items:center;gap:8px;font:500 .85rem var(--mono)}
 .shipped .live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.shipped .shot.fit{background:#fdf6ea;display:flex;align-items:center}
+.shipped .shot.fit img{height:auto;object-fit:contain}
 @media (max-width:760px){.shipped{grid-template-columns:1fr}.shipped .shot{border-right:0;border-bottom:1px solid var(--line)}}
 .faq{max-width:760px}
 details{border-top:1px solid var(--line);padding:16px 0}
@@ -306,8 +309,19 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 <section id="delivered">
   <div class="wrap">
     <div class="eyebrow">Delivered</div>
-    <h2>Recent delivery</h2>
+    <h2>Recent deliveries</h2>
     <p class="intro">Real work, shared with the client's permission.</p>
+<div class="shiplist">
+    <article class="shipped">
+      <a class="shot fit" href="https://sdpbca.org/" target="_blank" rel="noopener" aria-label="Open the SDPBCA website"><img src="work/sdpbca.jpg" alt="SDPBCA Durga Puja website home page" loading="lazy" width="960" height="470"></a>
+      <div class="body">
+        <span class="plot">delivered / web app · Oct 2026</span>
+        <h3>SDPBCA Durga Puja</h3>
+        <p>Website and installable app for a registered Durga Puja and Bengali cultural association in Greater Noida West. Events, photo downloads, Instagram reels, sponsor pages and a member enquiry form, plus a bhog coupon system that volunteers used at the food counter during the puja.</p>
+        <div class="gets"><span>Next.js on Vercel</span><span>Installable PWA</span><span>Coupon web app</span><span>Postgres</span></div>
+        <a class="live" href="https://sdpbca.org/" target="_blank" rel="noopener">Visit the live site →</a>
+      </div>
+    </article>
     <article class="shipped">
       <a class="shot" href="gaonwala/" target="_blank" rel="noopener" aria-label="Open the Gaonwala Makhana website"><img src="gaonwala/images/preview.jpg" alt="Gaonwala Makhana website home page" loading="lazy" width="960" height="570"></a>
       <div class="body">
@@ -318,6 +332,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
         <a class="live" href="gaonwala/" target="_blank" rel="noopener">Visit the live site →</a>
       </div>
     </article>
+    </div>
   </div>
 </section>
 
