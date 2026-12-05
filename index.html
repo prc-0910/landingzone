@@ -111,6 +111,16 @@ h2{font:700 clamp(1.7rem,3.6vw,2.4rem)/1.1 var(--display);letter-spacing:-.02em;
 .phases span{color:var(--muted);font-size:.95rem}
 .gets{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:14px;border-top:1px dashed var(--line)}
 .gets span{font:500 .78rem var(--mono);color:var(--ink);background:var(--paper);border:1px solid var(--line);padding:4px 9px;border-radius:3px}
+.shipped{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0;background:var(--sheet);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.shipped .shot{display:block;border-right:1px solid var(--line);background:var(--paper)}
+.shipped .shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left}
+.shipped .body{padding:26px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.shipped .plot{font:500 .75rem var(--mono);color:var(--mark)}
+.shipped h3{font:700 1.4rem/1.2 var(--display);margin:0}
+.shipped p{margin:0;color:var(--muted)}
+.shipped .live{display:inline-flex;align-items:center;gap:8px;font:500 .85rem var(--mono)}
+.shipped .live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+@media (max-width:760px){.shipped{grid-template-columns:1fr}.shipped .shot{border-right:0;border-bottom:1px solid var(--line)}}
 .faq{max-width:760px}
 details{border-top:1px solid var(--line);padding:16px 0}
 details:last-child{border-bottom:1px solid var(--line)}
@@ -293,6 +303,24 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
   </div>
 </section>
 
+<section id="delivered">
+  <div class="wrap">
+    <div class="eyebrow">Delivered</div>
+    <h2>Recent delivery</h2>
+    <p class="intro">Real work, shared with the client's permission.</p>
+    <article class="shipped">
+      <a class="shot" href="gaonwala/" target="_blank" rel="noopener" aria-label="Open the Gaonwala Makhana website"><img src="gaonwala/images/preview.jpg" alt="Gaonwala Makhana website home page" loading="lazy" width="960" height="570"></a>
+      <div class="body">
+        <span class="plot">delivered / web · Dec 2026</span>
+        <h3>Gaonwala Makhana</h3>
+        <p>Brand website for a makhana (fox nut) business from Bihar, based in Greater Noida West. Built from the client's flyers and logo into a fast, mobile-first site with one-tap call and WhatsApp ordering.</p>
+        <div class="gets"><span>Responsive website</span><span>GitHub Pages hosting</span><span>HTTPS</span></div>
+        <a class="live" href="gaonwala/" target="_blank" rel="noopener">Visit the live site →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
 <section id="tool">
   <div class="wrap">
     <div class="eyebrow">Free tools</div>
@@ -315,7 +343,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
     <details><summary>Do you work with small companies?</summary><p>Yes. Startups and mid-sized firms often benefit most, because getting the foundation right early saves expensive rework later.</p></details>
     <details><summary>Can you work alongside our existing IT team?</summary><p>Yes. Most engagements are done with your team so they understand and can maintain everything after handover.</p></details>
     <details><summary>Do you need admin access to our Azure environment?</summary><p>For reviews, read-only access is usually enough. Build work uses access you control and can remove at any time.</p></details>
-    <details><summary>How do you handle confidentiality?</summary><p>An NDA is signed before any environment details are shared, and client names are never published.</p></details>
+    <details><summary>How do you handle confidentiality?</summary><p>An NDA is signed before any environment details are shared, and client names are only published with the client's permission.</p></details>
   </div>
 </section>
 
