@@ -112,6 +112,7 @@ h2{font:700 clamp(1.7rem,3.6vw,2.4rem)/1.1 var(--display);letter-spacing:-.02em;
 .gets{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:14px;border-top:1px dashed var(--line)}
 .gets span{font:500 .78rem var(--mono);color:var(--ink);background:var(--paper);border:1px solid var(--line);padding:4px 9px;border-radius:3px}
 .shiplist{display:grid;gap:18px}
+.shipframe{display:block;width:100%;height:420px;border:0;background:transparent}
 .shipped{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0;background:var(--sheet);border:1px solid var(--line);border-radius:4px;overflow:hidden}
 .shipped .shot{display:block;border-right:1px solid var(--line);background:var(--paper)}
 .shipped .shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left}
@@ -322,16 +323,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
         <a class="live" href="https://sdpbca.org/" target="_blank" rel="noopener">Visit the live site →</a>
       </div>
     </article>
-    <article class="shipped">
-      <a class="shot" href="https://gaonwalamakhana.in/" target="_blank" rel="noopener" aria-label="Open the Gaonwala Makhana website"><img src="work/gaonwala.jpg" alt="Gaonwala Makhana website home page" loading="lazy" width="960" height="570"></a>
-      <div class="body">
-        <span class="plot">delivered / web · Dec 2026</span>
-        <h3>Gaonwala Makhana</h3>
-        <p>Brand website for a makhana (fox nut) business from Bihar, based in Greater Noida West. Built from the client's flyers and logo into a fast, mobile-first site with one-tap call and WhatsApp ordering.</p>
-        <div class="gets"><span>Responsive website</span><span>GitHub Pages hosting</span><span>HTTPS</span><span>Domain setup</span></div>
-        <a class="live" href="https://gaonwalamakhana.in/" target="_blank" rel="noopener">Visit the live site →</a>
-      </div>
-    </article>
+    <iframe class="shipframe" src="work/delivery-2.html" title="Client project" loading="lazy" scrolling="no"></iframe>
     </div>
   </div>
 </section>
